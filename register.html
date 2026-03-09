@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create your account</title>
+    <link rel="stylesheet" href="/src/style.css">
+</head>
+
+<body>
+    <div class="auth-container">
+        <div class="auth-card">
+            <h1>Create your account</h1>
+            <p class="subtitle">Let's get started with your 30 days free trial</p>
+
+            <form id="registerForm">
+                <div class="form-group">
+                    <label for="name">Name<span class="required">*</span></label>
+                    <input type="text" id="name" placeholder="johndoe" />
+                    <div class="error-text" id="nameError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email<span class="required">*</span></label>
+                    <input type="email" id="email" placeholder="johndoe@gmail.com" />
+                    <div class="error-text" id="emailError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Password<span class="required">*</span></label>
+                    <input type="password" id="password" placeholder="********" />
+                    <div class="hint-text">Password needs to have a minimal of 8 characters, 1 uppercase and 1 symbol
+                    </div>
+                    <div class="error-text" id="passwordError"></div>
+                </div>
+
+                <div class="form-group">
+                    <label for="retypePassword">Retype Password<span class="required">*</span></label>
+                    <input type="password" id="retypePassword" placeholder="********" />
+                    <div class="error-text" id="retypePasswordError"></div>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="terms" />
+                    <label for="terms">I agree to all term, privacy policy and fees</label>
+                    <div class="error-text" id="termsError"></div>
+                </div>
+
+                <button type="submit" class="btn-primary">Sign Up</button>
+            </form>
+
+            <p class="switch-page">
+                Already have an account? <a href="/index.html">Log in</a>
+            </p>
+        </div>
+    </div>
+    <script type="module" src="/src/register.js"></script>
+</body>
+
+</html>
